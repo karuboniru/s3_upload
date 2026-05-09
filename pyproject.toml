@@ -1,0 +1,15 @@
+[project]
+name = "s3_upload"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "boto3>=1.35",
+    "tomli-w>=1.1",
+]
+
+[project.scripts]
+s3-upload = "s3_upload:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
